@@ -8,6 +8,8 @@ Feature: Reach other places from a block with links
     Given the following "blocks" exist:
       | blockname   | contextlevel | reference | pagetypepattern | defaultregion |
       | kenda_vault | System       | 1         | site-index      | side-pre      |
+    And the following config values are set as admin:
+      | enablemyhome | 1 |
     And I log in as "admin"
 
   Scenario: The site has links for all blocks
