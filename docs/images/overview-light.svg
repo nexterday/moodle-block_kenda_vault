@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 254" role="img" aria-labelledby="t">
+<title id="t">On the left, three lines of text, each with a name, an address and an icon: Library, Timetable and Map. On the right, the block on a page, where each line has become a link with its icon.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="436" height="232" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="160" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">what you write</text>
+<text x="24" y="78" font-size="14" fill="#59636e"><tspan fill="#1f2328" font-weight="700">Library</tspan>|https://library.example.com|<tspan fill="#0f766e">fa-book</tspan></text>
+<text x="24" y="120" font-size="14" fill="#59636e"><tspan fill="#1f2328" font-weight="700">Timetable</tspan>|https://times.example.com|<tspan fill="#0f766e">fa-calendar</tspan></text>
+<text x="24" y="162" font-size="14" fill="#59636e"><tspan fill="#1f2328" font-weight="700">Map</tspan>|https://map.example.com|<tspan fill="#0f766e">fa-map</tspan></text>
+<text x="24" y="224" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">A name, an address, an icon.</text>
+<rect x="462" y="16" width="436" height="232" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<rect x="476" y="4" width="170" height="24" fill="#ffffff"/>
+<text x="484" y="22" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">what people see</text>
+<rect x="484" y="62" width="122" height="102" rx="6" fill="none" stroke="#8c959f" stroke-width="2.2"/>
+<path d="M535 85h20v24h-20zM535 103h20M541 85v18" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+<text x="545" y="145" font-size="16" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Library</text>
+<rect x="618" y="62" width="122" height="102" rx="6" fill="none" stroke="#8c959f" stroke-width="2.2"/>
+<path d="M667 88h24v21h-24zM667 95h24M673 84v7M685 84v7" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+<text x="679" y="145" font-size="16" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Timetable</text>
+<rect x="752" y="62" width="122" height="102" rx="6" fill="none" stroke="#8c959f" stroke-width="2.2"/>
+<path d="M813 110c-14-15-9-26 0-26s14 11 0 26zM810 93h6" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+<text x="813" y="145" font-size="16" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Map</text>
+<text x="484" y="224" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Each line is a link.</text>
+</g>
+</svg>
