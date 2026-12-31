@@ -1,66 +1,25 @@
 # Kenda links
 
-A block for Moodle with links to the places people need often, such as the library or the timetable. It belongs to the
-[Kenda theme](https://github.com/Nexterday/moodle-theme_kenda) and was also tested with Boost. A hobby project, inspired by
-watching a little kid navigate a Moodle LMS.
+A block for Moodle with links to the places people need often.
+
+The library, the timetable and the campus map are often outside of Moodle. This block shows links to such places, each with an icon. The site keeps one list, and a single course can have its own.
+
+Kenda is a hobby project, inspired by watching a little kid navigate a Moodle LMS. Version 0.1.0 is a development version and
+**not ready for production**.
+
+![Figure 1. The links of the site appear on the dashboard and in a history course. A biology course has a block with links of its own.](docs/images/figure-1.svg)
+
+*Figure 1. A block shows the links of the site until it has links of its own.*
 
 > [!IMPORTANT]
-> **Part of Kenda.** This block needs the theme and the engine. The other blocks are optional:
->
-> - **[Kenda theme](https://github.com/nexterday/moodle-theme_kenda)** (`theme_kenda`), required: the look, the dashboard, courses and navigation
-> - **[Kenda engine](https://github.com/nexterday/moodle-local_kenda)** (`local_kenda`), required: presets for kids, school, university, training, enterprise and medicine, the Studio, your own links, the inbox and the overviews for teaching and administration
-> - **[Next step](https://github.com/nexterday/moodle-block_kenda_nextup)** (`block_kenda_nextup`): a block with what comes next in a course
-> - **[Your teachers](https://github.com/nexterday/moodle-block_kenda_instructor)** (`block_kenda_instructor`): a block with the teachers, their office hours and a button to write to them
+> **Which plugins are needed.** This block needs the [Kenda theme](https://github.com/nexterday/moodle-theme_kenda)
+> (`theme_kenda`) and the [Kenda engine](https://github.com/nexterday/moodle-local_kenda) (`local_kenda`). The theme must be
+> installed, but the site may use another one. The blocks [Next step](https://github.com/nexterday/moodle-block_kenda_nextup) and
+> [Your teachers](https://github.com/nexterday/moodle-block_kenda_instructor) are optional.
 
-**Status:** development version 0.1.0, not ready for production.
+## Writing the links
 
-![The block Quick links](docs/screenshots/block.png)
-
-## What it does
-
-- **One list for the site.** Blocks without links of their own show the links of the site.
-- **Or links of your own.** Each block can have its own title and links.
-- **Checked.** Only pages of the site and addresses with http or https are accepted, and a mistake is reported with its line.
-
-## Requirements
-
-- Moodle 5.0 to 5.3
-- PHP 8.2 or later, as required by your Moodle version
-- The Kenda theme (`theme_kenda`) and its companion plugin (`local_kenda`) have to be installed. The theme does not have to be
-  in use.
-
-## Tested with
-
-In December 2026, with automatic tests. "Not tested" does not mean that it fails, only that nobody has tried.
-
-| | Tested | Not tested |
-| --- | --- | --- |
-| Moodle | 5.0.12 and 5.3.2 | 5.1, 5.2 |
-| PHP | 8.3 | 8.2, 8.4 |
-| Database | MariaDB 11.4, PostgreSQL 17 | MySQL |
-| Browser | Firefox 162 with Moodle 5.3, Chromium 156 with Moodle 5.0 and 5.3, both on Linux | Safari, Edge, Chrome on Windows and macOS |
-| Device | Windows of the size of a computer and of a phone | Real phones and tablets, the Moodle app |
-| Theme | Kenda and Boost | All others |
-
-## Quality
-
-| What | How much (version 0.1.0) |
-| --- | --- |
-| Unit tests | 11 tests with 29 checks, on Moodle 5.0 and 5.3 with PostgreSQL |
-| Browser tests | 1 scenarios with 12 steps in Chrome, on Moodle 5.0 and 5.3 |
-
-Not tested: real phones, MySQL. These numbers do not replace a trial on your own site. The [test plan](docs/TEST_PLAN.md) says how to repeat the tests.
-
-## Installation
-
-1. Install the Kenda theme and `local_kenda`.
-2. Copy this plugin to `blocks/kenda_vault` (`public/blocks/kenda_vault` in Moodle 5.1 and later).
-3. Open **Site administration > Notifications** and follow the steps.
-
-## Using the block
-
-Links are lines of text with name, address and icon, for the whole site under **Site administration > Plugins > Blocks > Quick
-links** or in the settings of a block:
+Each link is one line: a name, an address and an icon, with `|` between them.
 
 ```
 Library|https://library.example.com|fa-book
@@ -68,30 +27,52 @@ Timetable|https://timetable.example.com|fa-calendar
 All courses|/course/index.php
 ```
 
-The icon is a name from [Font Awesome](https://fontawesome.com/search?ic=free), which is part of Moodle, and can be left out. A
-block shows up to 24 links.
+| Part | Rule |
+|:--|:--|
+| Name | Any text |
+| Address | Starts with `https://` or `http://`, or with `/` for a page of the site |
+| Icon | A name from [Font Awesome](https://fontawesome.com/search?ic=free), or nothing |
 
-## Capabilities
+A line with a mistake is reported with its number, and nothing is saved. Font Awesome is part of Moodle.
 
-| Capability | Allows to | Default roles |
-| --- | --- | --- |
-| `block/kenda_vault:addinstance` | Add the block to a page | Teacher, manager |
-| `block/kenda_vault:myaddinstance` | Add the block to the own dashboard | Authenticated user |
+The links of the site are under **Site administration > Plugins > Blocks > Quick links**. Links for one block are in the settings
+of that block, together with its title.
 
-## Privacy
+![The block with four links and their icons](docs/screenshots/block.png)
 
-The block does not store data about people.
+*Figure 2. The block on a page, with example links.*
 
-## Limitations
+## Scope
 
-- Everybody who sees the block sees all of its links. The page behind a link decides who may open it.
+A block shows up to 24 links. Everybody who sees the block sees all of them. The page behind a link decides who may open it.
 
-## Contributing and support
+By default, teachers and managers may add the block to a page, and everybody to their own dashboard. One page can have several.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [SUPPORT.md](SUPPORT.md). Report security problems as described in
-[SECURITY.md](SECURITY.md).
+## Evidence
 
-## License
+Version 0.1.0 passes 11 unit tests and 1 browser scenario on Moodle 5.0 and 5.3, with PostgreSQL and Chrome. It was tested with the Kenda
+theme and with Boost; other themes were not tried.
 
-Copyright 2026 [Nexterday](https://github.com/Nexterday). GNU GPL v3 or later, see [LICENSE](LICENSE).
-Use at your own risk.
+Not tested: Moodle 5.1 and 5.2, MySQL, Safari, real phones. Try it on a copy of your site first. The
+[test plan](docs/TEST_PLAN.md) says how to repeat the tests.
+
+## Operation
+
+The block needs Moodle 5.0 to 5.3 and PHP 8.2 or later.
+
+1. Install the Kenda theme, then the Kenda engine.
+2. Copy this plugin to `blocks/kenda_vault` (`public/blocks/kenda_vault` from Moodle 5.1).
+3. Open **Site administration > Notifications** and follow the steps.
+
+The block stores no data about people.
+
+Further reading: [changes](CHANGELOG.md), [upgrading](UPGRADING.md), [support](SUPPORT.md), [contributing](CONTRIBUTING.md).
+Please report security problems as described in the [security policy](SECURITY.md).
+
+## Colophon
+
+| Checks on `main` | Current release | Moodle | Licence |
+|:--|:--|:--|:--|
+| [![Result of the latest checks](https://img.shields.io/github/actions/workflow/status/nexterday/moodle-block_kenda_vault/ci.yml?branch=main&style=flat-square&label=&color=57534c)](https://github.com/nexterday/moodle-block_kenda_vault/actions/workflows/ci.yml) | [![Latest release](https://img.shields.io/github/v/release/nexterday/moodle-block_kenda_vault?include_prereleases&style=flat-square&label=&color=57534c)](https://github.com/nexterday/moodle-block_kenda_vault/releases) | 5.0 to 5.3 | [GNU GPL v3 or later](LICENSE) |
+
+Copyright 2026 [Nexterday](https://github.com/nexterday). Use at your own risk.
