@@ -7,7 +7,7 @@ The library, the timetable and the campus map are often outside of Moodle. This 
 Kenda is a hobby project, inspired by watching a little kid navigate a Moodle LMS. Version 0.1.0 is a development version and
 **not ready for production**.
 
-![Figure 1. The links of the site appear on the dashboard and in a history course. A biology course has a block with links of its own.](docs/images/figure-1.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/figure-1-dark.svg"><img src="docs/images/figure-1-light.svg" width="100%" alt="Figure 1. A tree with two lists of links. The links of the site, Library, Timetable and Sports, appear in the blocks on the dashboard and in a history course. The block in a biology course has its own links, Microscopes and Herbarium."></picture>
 
 *Figure 1. A block shows the links of the site until it has links of its own.*
 
