@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps with two courses. The blocks in History and Biology both show the links of the site: Library, Timetable and Map. The teacher of Biology writes own links into the settings of that block. Biology then shows Lab rules and Herbarium, and History still shows the links of the site.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="16" y="4" width="170" height="24" fill="#0d1117"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">1 the same list</text>
+<text x="79" y="64" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" xml:space="preserve">History</text>
+<rect x="20" y="76" width="118" height="104" rx="5" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="34" y="106" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Library</text>
+<text x="34" y="134" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Timetable</text>
+<text x="34" y="162" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Map</text>
+<text x="209" y="64" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" xml:space="preserve">Biology</text>
+<rect x="150" y="76" width="118" height="104" rx="5" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="164" y="106" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Library</text>
+<text x="164" y="134" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Timetable</text>
+<text x="164" y="162" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Map</text>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Both blocks show the</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">links of the site.</text>
+<path d="M303 147l-12-9v18z" fill="#9198a1"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="322" y="4" width="201" height="24" fill="#0d1117"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">2 a teacher writes</text>
+<text x="385" y="64" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" xml:space="preserve">History</text>
+<rect x="326" y="76" width="118" height="104" rx="5" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="340" y="106" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Library</text>
+<text x="340" y="134" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Timetable</text>
+<text x="340" y="162" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Map</text>
+<text x="515" y="64" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" xml:space="preserve">Biology</text>
+<rect x="456" y="76" width="118" height="104" rx="5" fill="none" stroke="#5eead4" stroke-width="2.4"/>
+<path d="M470 108h86" fill="none" stroke="#5eead4" stroke-width="3"/>
+<path d="M470 134h70" fill="none" stroke="#5eead4" stroke-width="3"/>
+<path d="M470 150v16" fill="none" stroke="#5eead4" stroke-width="2.6"/>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Own links go into the</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">settings of this block.</text>
+<path d="M609 147l-12-9v18z" fill="#9198a1"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="628" y="4" width="191" height="24" fill="#0d1117"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">3 Biology differs</text>
+<text x="691" y="64" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" xml:space="preserve">History</text>
+<rect x="632" y="76" width="118" height="104" rx="5" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="646" y="106" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Library</text>
+<text x="646" y="134" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Timetable</text>
+<text x="646" y="162" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Map</text>
+<text x="821" y="64" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle" xml:space="preserve">Biology</text>
+<rect x="762" y="76" width="118" height="104" rx="5" fill="none" stroke="#5eead4" stroke-width="2.4"/>
+<text x="776" y="106" font-size="14" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">Lab rules</text>
+<text x="776" y="134" font-size="14" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">Herbarium</text>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Own links replace those of</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">the site, only here.</text>
+</g>
+</svg>
